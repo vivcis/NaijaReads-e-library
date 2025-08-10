@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NaijaReads - Nigerian Digital Library</title>
+    
+    <!-- External CSS Files -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="assets/fonts.css">
+    
+    <!-- Google Fonts for Futuristic Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== HEADER WITH FUTURISTIC DESIGN ===== -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="images/logo.webp" alt="NaijaReads Logo" class="logo">
+                <h1 class="site-title">
+                    <span class="glitch" data-text="NAIJAREADS">NAIJAREADS</span>
+                </h1>
+            </div>
+            <p class="header-tagline">Nigerian Stories • Global Impact • Digital Future</p>
+        </div>
+        <div class="header-overlay"></div>
+    </header>
+
+    <!-- ===== FUTURISTIC TOP NAVIGATION ===== -->
+    <nav class="top-nav">
+        <ul class="nav-list">
+            <li><a href="#" class="nav-link active" data-page="home">
+                <span class="nav-icon"></span>
+                <span class="nav-text">Home</span>
+            </a></li>
+            <li><a href="#" class="nav-link" data-page="portfolio">
+                <span class="nav-icon"></span>
+                <span class="nav-text">Library</span>
+            </a></li>
+            <li><a href="#" class="nav-link" data-page="about">
+                <span class="nav-icon"></span>
+                <span class="nav-text">About</span>
+            </a></li>
+            <li><a href="#" class="nav-link" data-page="contact">
+                <span class="nav-icon"></span>
+                <span class="nav-text">Contact</span>
+            </a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== MAIN CONTAINER ===== -->
+    <div class="container">
+        <!-- ===== SIDEBAR NAVIGATION ===== -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h3 class="sidebar-title">Navigation Matrix</h3>
+            </div>
+            <ul class="sidebar-nav">
+                <li><a href="#" class="sidebar-link active" data-page="home">
+                    <span class="sidebar-icon">🏠</span>
+                    <span class="sidebar-text">Home Base</span>
+                </a></li>
+                <li><a href="#" class="sidebar-link" data-page="portfolio">
+                    <span class="sidebar-icon">📚</span>
+                    <span class="sidebar-text">Nigerian Library</span>
+                </a></li>
+                <li><a href="#" class="sidebar-link" data-page="about">
+                    <span class="sidebar-icon">ℹ️</span>
+                    <span class="sidebar-text">System Info</span>
+                </a></li>
+                <li><a href="#" class="sidebar-link" data-page="contact">
+                    <span class="sidebar-icon">📡</span>
+                    <span class="sidebar-text">Communications</span>
+                </a></li>
+            </ul>
+        </aside>
+
+        <!-- ===== MAIN CONTENT AREA ===== -->
+        <main class="main-content">
+            <!-- ===== HOME PAGE ===== -->
+            <div id="home" class="page active">
+                <div class="page-header">
+                    <h2 class="page-title">Welcome to NaijaReads's Premier Digital Library</h2>
+                </div>
+                
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <h3 class="hero-title">Discover Nigerian Literary Excellence</h3>
+                        <p class="hero-description">
+                            Immerse yourself in the rich tapestry of Nigerian literature. From Chinua Achebe to Chimamanda Ngozi Adichie, 
+                            explore the stories that define our nation and inspire the world.
+                        </p>
+                        <button class="cta-button" data-target="portfolio">
+                            <span class="button-text">Explore Nigerian Literature</span>
+                            <span class="button-arrow">→</span>
+                        </button>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="floating-books">
+                            <div class="book-item">📖</div>
+                            <div class="book-item">📚</div>
+                            <div class="book-item">📓</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Feature Grid -->
+                <div class="features-grid">
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature-icon">🇳🇬</div>
+                        <h4 class="feature-title">Nigerian Heritage</h4>
+                        <p class="feature-description">Celebrating over 500 Nigerian authors and their literary contributions to the world.</p>
+                        <div class="feature-stats">500+ Authors</div>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-icon">🎭</div>
+                        <h4 class="feature-title">Cultural Diversity</h4>
+                        <p class="feature-description">Stories from all regions - Hausa, Yoruba, Igbo, and over 250 ethnic groups.</p>
+                        <div class="feature-stats">All 36 States</div>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="feature-icon">📱</div>
+                        <h4 class="feature-title">Digital Access</h4>
+                        <p class="feature-description">Read offline, bookmark favorites, and sync across all your devices seamlessly.</p>
+                        <div class="feature-stats">Cross-Platform</div>
+                    </div>
+                    
+                    <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                        <div class="feature-icon">💎</div>
+                        <h4 class="feature-title">Award Winners</h4>
+                        <p class="feature-description">Nobel Prize winners, Booker Prize recipients, and Nigeria Prize for Literature.</p>
+                        <div class="feature-stats">50+ Awards</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== LIBRARY/PORTFOLIO PAGE ===== -->
+            <div id="portfolio" class="page">
+                <div class="page-header">
+                    <h2 class="page-title">Nigerian Literature Collection</h2>
+                    <div class="search-container">
+                        <input type="text" placeholder="Search Nigerian novels, authors, genres..." class="search-input">
+                        <button class="search-button"></button>
+                    </div>
+                </div>
+                
+                <!-- Book Categories -->
+                <div class="category-filters">
+                    <button class="filter-btn active" data-category="all">All Books</button>
+                    <button class="filter-btn" data-category="classic">Classics</button>
+                    <button class="filter-btn" data-category="contemporary">Contemporary</button>
+                    <button class="filter-btn" data-category="poetry">Poetry</button>
+                    <button class="filter-btn" data-category="drama">Drama</button>
+                    <button class="filter-btn" data-category="young-adult">Young Adult</button>
+                </div>
+                
+                <!-- Books Grid -->
+                <div class="books-grid">
+                    <div class="book-card" data-category="classic" data-aos="zoom-in">
+                        <div class="book-cover">
+                            <img src="images/TFA1.jpg" alt="Things Fall Apart" class="book-image">
+                            <div class="book-overlay">
+                                <button class="read-btn">Read Now</button>
+                                <button class="download-btn">Download</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4 class="book-title">Things Fall Apart</h4>
+                            <p class="book-author">Chinua Achebe</p>
+                            <div class="book-meta">
+                                <span class="book-category">Classic</span>
+                                <span class="book-price">₦7,500</span>
+                            </div>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(2,847 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="book-card" data-category="contemporary" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="book-cover">
+                            <img src="images/PH.jpeg" alt="Purple Hibiscus" class="book-image">
+                            <div class="book-overlay">
+                                <button class="read-btn">Read Now</button>
+                                <button class="download-btn">Download</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4 class="book-title">Purple Hibiscus</h4>
+                            <p class="book-author">Chimamanda Ngozi Adichie</p>
+                            <div class="book-meta">
+                                <span class="book-category">Contemporary</span>
+                                <span class="book-price">₦6,200</span>
+                            </div>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(1,956 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="book-card" data-category="contemporary" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="book-cover">
+                            <img src="images/yellow-sun.jpg" alt="Half of a Yellow Sun" class="book-image">
+                            <div class="book-overlay">
+                                <button class="read-btn">Read Now</button>
+                                <button class="download-btn">Download</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4 class="book-title">Half of a Yellow Sun</h4>
+                            <p class="book-author">Chimamanda Ngozi Adichie</p>
+                            <div class="book-meta">
+                                <span class="book-category">Contemporary</span>
+                                <span class="book-price">₦7,800</span>
+                            </div>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(2,134 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="book-card" data-category="classic" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="book-cover">
+                            <img src="images/TPWD.jpeg" alt="The Palm-Wine Drinkard" class="book-image">
+                            <div class="book-overlay">
+                                <button class="read-btn">Read Now</button>
+                                <button class="download-btn">Download</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4 class="book-title">The Palm-Wine Drinkard</h4>
+                            <p class="book-author">Amos Tutuola</p>
+                            <div class="book-meta">
+                                <span class="book-category">Classic</span>
+                                <span class="book-price">₦5,800</span>
+                            </div>
+                            <div class="book-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(1,423 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="book-card" data-category="contemporary" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="book-cover">
+                            <img src="images/LW.jpeg" alt="Lagos Wife" class="book-image">
+                            <div class="book-overlay">
+                                <button class="read-btn">Read Now</button>
+                                <button class="download-btn">Download</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4 class="book-title">Lagos Wife</h4>
+                            <p class="book-author">Vanessa Walters</p>
+                            <div class="book-meta">
+                                <span class="book-category">Contemporary</span>
+                                <span class="book-price">₦4,100</span>
+                            </div>
+                            <div class="book-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(892 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="book-card" data-category="poetry" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="book-cover">
+                            <img src="images/YMSFAD1.jpeg" alt="The Beautiful Ones" class="book-image">
+                            <div class="book-overlay">
+                                <button class="read-btn">Read Now</button>
+                                <button class="download-btn">Download</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4 class="book-title">You Must Set Forth at Dawn</h4>
+                            <p class="book-author">Wole Soyinka</p>
+                            <div class="book-meta">
+                                <span class="book-category">Memoir</span>
+                                <span class="book-price">₦5,600</span>
+                            </div>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(1,567 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card" data-category="contemporary" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="book-cover">
+                            <img src="images/TSLOBSW.jpeg" alt="So Long a Letter" class="book-image">
+                            <div class="book-overlay">
+                                <button class="read-btn">Read Now</button>
+                                <button class="download-btn">Download</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4 class="book-title">The Secret Lives of Baba Segi's Wives</h4>
+                            <p class="book-author">Lola Shoneyin</p>
+                            <div class="book-meta">
+                                <span class="book-category">Contemporary</span>
+                                <span class="book-price">₦5,400</span>
+                            </div>
+                            <div class="book-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(1,234 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card" data-category="young-adult" data-aos="zoom-in" data-aos-delay="700">
+                        <div class="book-cover">
+                            <img src="images/COBNB.jpeg" alt="Children of Blood and Bone" class="book-image">
+                            <div class="book-overlay">
+                                <button class="read-btn">Read Now</button>
+                                <button class="download-btn">Download</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4 class="book-title">Children of Blood and Bone</h4>
+                            <p class="book-author">Tomi Adeyemi</p>
+                            <div class="book-meta">
+                                <span class="book-category">Young Adult</span>
+                                <span class="book-price">₦7,500</span>
+                            </div>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(3,456 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card" data-category="contemporary" data-aos="zoom-in" data-aos-delay="800">
+                        <div class="book-cover">
+                            <img src="images/SWM.png" alt="Stay With Me" class="book-image">
+                            <div class="book-overlay">
+                                <button class="read-btn">Read Now</button>
+                                <button class="download-btn">Download</button>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4 class="book-title">Stay With Me</h4>
+                            <p class="book-author">Ayọ̀bámi Adébáyọ̀</p>
+                            <div class="book-meta">
+                                <span class="book-category">Contemporary</span>
+                                <span class="book-price">₦9,900</span>
+                            </div>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(1,789 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== ABOUT PAGE ===== -->
+            <div id="about" class="page">
+                <div class="page-header">
+                    <h2 class="page-title">About NaijaReads</h2>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-intro">
+                        <p class="intro-text">
+                            NaijaReads is Nigeria's premier digital library dedicated to preserving, promoting, and 
+                            celebrating Nigerian literature. Founded in 2024, we're bridging the gap between traditional 
+                            storytelling and digital innovation, making Nigerian literary treasures accessible to readers worldwide.
+                        </p>
+                    </div>
+                    
+                    <div class="mission-section">
+                        <h3 class="section-title">Our Mission</h3>
+                        <p class="section-text">
+                            To be the global gateway to Nigerian literature, ensuring that the rich narratives of our diverse 
+                            cultures, languages, and experiences reach every corner of the world. We believe Nigerian stories 
+                            have the power to transform minds, build bridges, and inspire generations.
+                        </p>
+                    </div>
+                    
+                    <div class="features-section">
+                        <h3 class="section-title">Why Choose NaijaReads?</h3>
+                        <div class="feature-list">
+                            <div class="feature-item">
+                                <span class="feature-bullet">🇳🇬</span>
+                                <strong>Authentic Nigerian Content:</strong> Curated collection from established and emerging Nigerian authors
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-bullet">🏆</span>
+                                <strong>Award-Winning Literature:</strong> Nobel, Booker, and Caine Prize winners in our collection
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-bullet">🌍</span>
+                                <strong>Cultural Preservation:</strong> Digitizing and preserving Nigeria's literary heritage
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-bullet">👥</span>
+                                <strong>Community Support:</strong> Supporting emerging Nigerian authors and publishers
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-bullet">📱</span>
+                                <strong>Modern Experience:</strong> Seamless reading across all devices with offline capabilities
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="team-section">
+                        <h3 class="section-title">Our Vision</h3>
+                        <p class="section-text">
+                            We envision a world where Nigerian literature occupies its rightful place in global discourse. 
+                            Our team of literary enthusiasts, technologists, and cultural preservationists work tirelessly 
+                            from our Lagos headquarters to make this vision a reality. We're not just a digital library - 
+                            we're custodians of Nigeria's literary soul.
+                        </p>
+                    </div>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">2,500+</div>
+                            <div class="stat-label">Nigerian Books</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Nigerian Authors</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">75,000+</div>
+                            <div class="stat-label">Active Readers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">36</div>
+                            <div class="stat-label">States Represented</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== CONTACT PAGE ===== -->
+            <div id="contact" class="page">
+                <div class="page-header">
+                    <h2 class="page-title">Connect with NaijaReads</h2>
+                </div>
+
+                <!-- Prominent Newsletter Signup Section -->
+                <div class="newsletter-hero-section">
+                    <div class="newsletter-hero-content">
+                        <h3 class="newsletter-hero-title">📧 Join Our Newsletter</h3>
+                        <p class="newsletter-hero-subtitle">
+                            Get exclusive access to Nigerian literature, author interviews, and special offers!
+                        </p>
+                        <form class="newsletter-hero-form">
+                            <div class="newsletter-hero-input-group">
+                                <input type="email" placeholder="Enter your email address" class="newsletter-hero-input" required>
+                                <button type="submit" class="newsletter-hero-btn">
+                                    Join 25,000+ Readers
+                                </button>
+                            </div>
+                            <p class="newsletter-privacy">We respect your privacy. Unsubscribe at any time.</p>
+                        </form>
+                    </div>
+                    <div class="newsletter-benefits-quick">
+                        <div class="benefit-quick">✨ Weekly book recommendations</div>
+                        <div class="benefit-quick">💰 Exclusive 30% discount codes</div>
+                        <div class="benefit-quick">🎯 Early access to new releases</div>
+                    </div>
+                </div>
+                
+                <div class="contact-content">
+                    <!-- Contact Form Section -->
+                    <div class="contact-form-section">
+                        <h3 class="form-title">Send us a Message</h3>
+                        <form class="contact-form" action="mailto:hello@naijareads.com" method="post" enctype="text/plain">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" id="name" name="name" class="form-input" required>
+                                <div class="input-line"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                                <div class="input-line"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-input">
+                                <div class="input-line"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <select id="subject" name="subject" class="form-input" required>
+                                    <option value="">Select a topic</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="author">Author Submissions</option>
+                                    <option value="publisher">Publisher Partnership</option>
+                                    <option value="technical">Technical Support</option>
+                                    <option value="feedback">Feedback & Suggestions</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="input-line"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" rows="5" class="form-textarea" required placeholder="Tell us about your inquiry..."></textarea>
+                                <div class="input-line"></div>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-effect"></span>
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <!-- Detailed Newsletter Section -->
+                    <div class="newsletter-section">
+                        <div class="newsletter-container">
+                            <div class="newsletter-header">
+                                <h3 class="newsletter-title">📰 NaijaReads Community</h3>
+                                <p class="newsletter-subtitle">
+                                    Be the first to discover new Nigerian authors, exclusive content, and literary events. 
+                                    Join over 25,000 book lovers celebrating Nigerian literature!
+                                </p>
+                            </div>
+                            
+                            <div class="newsletter-benefits">
+                                <h4>🎁 What you'll get:</h4>
+                                <ul class="benefits-list">
+                                    <li>📚 Weekly featured Nigerian author spotlights</li>
+                                    <li>🎯 Early access to new book releases</li>
+                                    <li>💰 Exclusive discount codes (up to 30% off)</li>
+                                    <li>📅 Invitations to virtual book clubs and author events</li>
+                                    <li>🎨 Monthly Nigerian literature magazine (digital)</li>
+                                    <li>🏆 First access to limited edition publications</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="newsletter-stats">
+                                <div class="stat">
+                                    <span class="stat-num">25,000+</span>
+                                    <span class="stat-desc">Newsletter Subscribers</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-num">95%</span>
+                                    <span class="stat-desc">Reader Satisfaction</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-num">Weekly</span>
+                                    <span class="stat-desc">Fresh Content</span>
+                                </div>
+                            </div>
+
+                            <div class="newsletter-testimonial">
+                                <blockquote>
+                                    "NaijaReads newsletter introduced me to incredible authors I never knew existed. 
+                                    It's like having a personal literary guide to the best of Nigerian literature!"
+                                </blockquote>
+                                <cite>- Amina S., Lagos</cite>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="contact-info-section">
+                    <h3 class="info-title">Other Ways to Reach Us</h3>
+                    <div class="contact-grid">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:hello@naijareads.com">hello@naijareads.com</a>
+                                <small>Author submissions: authors@naijareads.com</small>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <span>+234 817 555 0123</span>
+                                <small>WhatsApp support available</small>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-details">
+                                <h4>Live Chat</h4>
+                                <span>Available 9AM - 9PM WAT</span>
+                                <small>Instant support on our website</small>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Address</h4>
+                                <span>15 Ademola Adetokunbo Street<br>Victoria Island, Lagos, Nigeria</span>
+                                <small>Near National Theatre</small>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-details">
+                                <h4>Office Hours</h4>
+                                <span>Monday - Friday: 8AM - 6PM<br>Saturday: 10AM - 4PM</span>
+                                <small>Sunday: Online support only</small>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">🌐</div>
+                            <div class="contact-details">
+                                <h4>Social Media</h4>
+                                <span>@NaijaReads on Instagram, Twitter<br>NaijaReads on Facebook</span>
+                                <small>Follow for daily book recommendations</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 NaijaReads. All rights reserved. | Celebrating Nigerian Literature Worldwide</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Author Submissions</a>
+                <a href="#">Publisher Partners</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
